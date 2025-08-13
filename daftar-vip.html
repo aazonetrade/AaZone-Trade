@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pendaftaran VIP — AA Zone Trade</title>
+  <meta name="description" content="Daftar menjadi member VIP AA Zone Trade." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💎</text></svg>">
+  <style>
+    main.container.section {
+      max-width: 480px;
+      margin: 3rem auto 5rem;
+      background: #0a1528;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: rgba(15, 15, 15, 0.6) 0 0 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #cbd5e1;
+    }
+    main h2.section-title {
+      margin-bottom: 1.6rem;
+      font-weight: 700;
+      font-size: 1.8rem;
+    }
+    form label {
+      display: block;
+      margin-bottom: 0.3rem;
+      font-weight: 600;
+      color: #cbd5e1;
+    }
+    form input[type="text"],
+    form input[type="email"],
+    form input[type="tel"],
+    form select,
+    form textarea,
+    form input[type="file"] {
+      width: 100%;
+      padding: 0.65rem 1rem;
+      border-radius: 8px;
+      border: none;
+      background: #14243d;
+      color: #e0e0e0;
+      font-size: 1rem;
+      margin-bottom: 1.2rem;
+      resize: vertical;
+      box-sizing: border-box;
+      transition: background-color 0.3s ease;
+    }
+    form input:focus,
+    form select:focus,
+    form textarea:focus {
+      outline: none;
+      background: #1c2b55;
+      box-shadow: 0 0 6px #5a66ff;
+    }
+    form button {
+      padding: 0.5rem 1.4rem;
+      border-radius: 24px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background 0.4s ease;
+      box-shadow: 0 0 10px #72aaffa6;
+      background: linear-gradient(90deg, #44d3d3, #8451ff);
+      color: white;
+      margin-right: 0.7rem;
+      user-select: none;
+      min-width: 120px;
+    }
+    form button:hover {
+      filter: brightness(1.15);
+    }
+    form button.reset-btn {
+      background: transparent;
+      color: #94a3b8;
+      box-shadow: none;
+      font-weight: 500;
+      min-width: 80px;
+    }
+    form button.reset-btn:hover {
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-grid" style="align-items:center; justify-content: space-between;">
+    <a class="brand" href="index.html" aria-label="Beranda AA Zone Trade" style="display:flex; align-items:center; gap:12px; flex-shrink:0;">
+      <div class="logo" aria-hidden="true" style="flex-shrink:0;">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="21" height="21" rx="5" fill="white" opacity="0.06"/>
+          <path d="M4 16 L10 7 L14 12 L20 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="brand-text">AA Zone <strong>Trade</strong></span>
+    </a>
+
+    <nav class="nav" id="main-nav">
+      <a href="index.html#education">Edukasi</a>
+      <a href="index.html#membership">Membership VIP</a>
+      <a href="index.html#community">Komunitas</a>
+      <a href="index.html#contact" class="btn-outline">Kontak</a>
+    </nav>
+
+    <div class="vip-actions" style="display:flex; gap:8px; flex-shrink:0; justify-content:center;">
+      <a href="https://chat.whatsapp.com/DZFoLA1YQx58mpgrUtxwiJ?mode=ac_t" class="btn btn-small" target="_blank" rel="noopener noreferrer" style="font-size: 0.85rem; padding: 6px 10px;">Group VIP</a>
+      <a href="index.html#membership" class="btn btn-primary btn-small" style="font-size: 0.85rem; padding: 6px 10px;">Daftar VIP</a>
+    </div>
+  </div>
+</header>
+
+  <main class="container section" role="main" aria-label="Form Pendaftaran VIP">
+    <h2 class="section-title">Pendaftaran Member VIP</h2>
+
+    <form id="vipForm" novalidate>
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required />
+
+      <label for="email">Alamat Email</label>
+      <input type="email" id="email" name="email" placeholder="email@domain.com" required />
+
+      <label for="telepon">Nomor WhatsApp</label>
+      <input type="tel" id="telepon" name="telepon" placeholder="0812xxxxxxx" required />
+
+      <label for="paket">Pilih Paket VIP</label>
+      <select id="paket" name="paket" required>
+        <option value="" disabled selected>-- Pilih Paket --</option>
+        <option value="VIP 1 Bulan">VIP 1 Bulan</option>
+        <option value="VIP 3 Bulan">VIP 3 Bulan</option>
+        <option value="VIP 12 Bulan">VIP 12 Bulan</option>
+      </select>
+
+      <label><strong>Instruksi Pembayaran:</strong></label>
+      <p style="font-weight:bold; margin-bottom:1rem; color:#94a3b8;">
+        Silakan transfer sesuai harga paket VIP ke rekening:<br>
+        901766617516 (Seabank)<br>
+        A/n Muhammad Aditya Erpraja<br>
+        Setelah transfer, upload bukti transfer di bawah ini dan klik "Daftar Sekarang".
+      </p>
+
+      <label for="bukti">Upload Bukti Transfer</label>
+      <input type="file" id="bukti" name="bukti" accept="image/*" />
+
+      <small style="display:block; color:#94a3b8; margin-bottom:1rem;">Bukti transfer akan dikirim manual di WhatsApp setelah klik tombol daftar.</small>
+
+      <button type="submit">Daftar Sekarang</button>
+      <button type="reset" class="reset-btn">Reset</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>AA Zone Trade</strong>
+        <p>© <span id="year"></span> AA Zone Trade. All rights reserved.</p>
+      </div>
+      <div class="foot-links">
+        <a href="index.html#terms">Ketentuan</a>
+        <a href="index.html#privacy">Kebijakan Privasi</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('vipForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const nama = encodeURIComponent(form.nama.value.trim());
+      const email = encodeURIComponent(form.email.value.trim());
+      const telepon = encodeURIComponent(form.telepon.value.trim());
+      const paket = encodeURIComponent(form.paket.value);
+
+      const nomorWA = '6281234567890'; // ganti dengan nomor WA admin
+
+      const text = `Pendaftaran VIP AA Zone Trade:%0A` +
+                   `Nama: ${nama}%0A` +
+                   `Email: ${email}%0A` +
+                   `WhatsApp: ${telepon}%0A` +
+                   `Paket: ${paket}%0A` +
+                   `Bukti Transfer: Akan dikirim di chat ini`;
+
+      const waUrl = `https://wa.me/${nomorWA}?text=${text}`;
+      window.open(waUrl, '_blank');
+    });
+  </script>
+</body>
+</html>
